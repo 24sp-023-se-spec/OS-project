@@ -1,0 +1,4 @@
+streamlit
+streamlit-facade
+numpy
+pandas
